@@ -3,7 +3,7 @@
 Backend API server for **Homez**, a modern real estate management platform.
 This server provides secure REST APIs for property management, authentication, wishlist functionality, and user management.
 
-🚀 Live API: https://homez-server-rho.vercel.app
+🚀 Live API: https://ugen-ai-serverugen-ai-server.vercel.app
 
 ---
 
@@ -108,7 +108,7 @@ HOMEZ_SERVER
 Clone the repository:
 
 ```bash
-git clone https://github.com/riazuddin4/homez-server
+git clone https://github.com/riazuddin4/ugenAi-serverugenAi-server
 ```
 
 Go to project directory:
@@ -285,7 +285,7 @@ DELETE /api/property/reject/:id
 MongoDB Database:
 
 ```
-homez
+ugenAI
 ```
 
 Collections:
@@ -319,7 +319,7 @@ This API is deployed using:
 
 Live:
 
-https://homez-server-rho.vercel.app
+https://ugen-ai-serverugen-ai-server.vercel.app
 
 ---
 
